@@ -17,12 +17,14 @@ Je suis ouverte à des stages dans des domaines variés : simulation numérique,
 - **Langages** : C, C++, Python, MATLAB, SQL
 - **Traitement de données** : NumPy, Pandas, exploration et visualisation de données
 - **Calcul scientifique** : modélisation, simulation numérique, algèbre linéaire, calcul parallèle (MPI)
-- **Optimisation** : méthode du simplexe, algorithmes de graphes, recherche opérationnelle
+- **Optimisation** : programmation linéaire, algorithmes de graphes, recherche opérationnelle
 - **Outils** : Git, LaTeX, VS Code
 
 ## Projets
+- **Recherche opérationnelle avec MATLAB** : algorithmes de graphes, plus courts chemins (Dijkstra, Ford-Bellman), flot maximal (Ford-Fulkerson) et problème de transport (coin nord-ouest, Balas-Hammer).
+- **Programmation linéaire avec MATLAB** : modélisation et résolution de problèmes d'optimisation avec linprog, et analyse de sensibilité.
 
-- **Algorithmes de réseaux** : implémentation en C++ et MATLAB des algorithmes de Dijkstra, Bellman-Ford, Ford-Fulkerson et Stepping-Stone.
+- **Algorithmes de réseaux** : implémentation en C++ des algorithmes de Dijkstra et Stepping-Stone.
 - **L'intelligence artificielle dans la prise de décision** : projet comparant les méthodes traditionnelles de prise de décision aux méthodes d'intelligence artificielle.
 - **Optimisation de la trajectoire d'un attaquant de football** : modélisation par le formalisme lagrangien et les équations d'Euler-Lagrange, avec simulation numérique en Python.
 
